@@ -1,0 +1,20 @@
+{
+  "name": "Show Up Everyday - 2026 ❤️",
+  "short_name": "Show Up",
+  "description": "A personal consistency tracker for self-growth and reflection",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#40a040",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
