@@ -3,7 +3,7 @@ import './globals.css'
 import SWRegister from './sw-register'
 
 export const metadata: Metadata = {
-  title: 'Show Up Everyday - 2026 ❤️',
+  title: 'Show Up Everyday - 2026',
   description: 'A personal consistency tracker for self-growth and reflection',
   manifest: '/manifest.json',
   appleWebApp: {

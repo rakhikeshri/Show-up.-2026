@@ -137,7 +137,7 @@ export async function generatePDF(): Promise<void> {
     doc.setFontSize(28)
     doc.setTextColor(255, 255, 255)
     doc.setFont('helvetica', 'bold')
-    doc.text('Show Up Everyday - 2026 ❤️', 105, 25, { align: 'center' })
+    doc.text('Show Up Everyday - 2026', 105, 25, { align: 'center' })
     
     doc.setFontSize(10)
     doc.setTextColor(255, 255, 255)
@@ -291,7 +291,7 @@ export async function generatePDF(): Promise<void> {
         doc.setFontSize(12)
         doc.setTextColor(255, 255, 255)
         doc.setFont('helvetica', 'bold')
-        doc.text('Show Up Everyday - 2026 ❤️ - Summary (continued)', 105, 10, { align: 'center' })
+        doc.text('Show Up Everyday - 2026 - Summary (continued)', 105, 10, { align: 'center' })
         yPos = 25
       }
       const lines = doc.splitTextToSize(line, maxWidth)
@@ -306,7 +306,7 @@ export async function generatePDF(): Promise<void> {
       doc.setTextColor(150, 150, 150)
       doc.setFont('helvetica', 'normal')
       doc.text(
-        `Page ${i} of ${pageCount} | Show Up Everyday - 2026 ❤️`,
+        `Page ${i} of ${pageCount} | Show Up Everyday - 2026`,
         105,
         285,
         { align: 'center' }
